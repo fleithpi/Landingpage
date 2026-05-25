@@ -1,0 +1,1 @@
+Uma Landing Page (ou Página de Aterrissagem) é uma página web criada com um único objetivo central: a conversão. Diferente de um site tradicional ou da página inicial de uma empresa, que encoraja a exploração por várias seções, a landing page é desenhada para guiar o visitante a realizar uma ação específica, sem distrações.
